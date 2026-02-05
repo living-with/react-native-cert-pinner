@@ -74,5 +74,5 @@ dependencies {
     //noinspection GradleDynamicVersion
     implementation 'com.facebook.react:react-native:+'  // From node_modules
     // Should, generally, be kept in sync with the Android SDK version used by @sentry/react-native
-    implementation 'io.sentry:sentry-android:[7.8.0,8)'
+    implementation 'io.sentry:sentry-android:[7.22.6,8)'
 }
