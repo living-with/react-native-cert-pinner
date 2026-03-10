@@ -1,7 +1,7 @@
 
 #import "CertPinner.h"
-#import <Sentry/SentrySDK.h>
 
+@import Sentry;
 @import TrustKit;
 
 @implementation CertPinner
